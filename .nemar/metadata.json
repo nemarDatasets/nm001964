@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "STEW: Simultaneous Task EEG Workload Dataset",
-  "description": "This dataset is a BIDS derivative of the STEW (Simultaneous Task EEG Workload) dataset, containing 96 continuous 14-channel Emotiv EPOC EEG recordings (128 Hz, 150 s each) from 48 participants. Recordings were reconstructed from the overlapping 2 s windows distributed in the MONSTER benchmark mirror. Binary workload targets are preserved as events for eyes-open rest and SIMKAP multitasking conditions.",
-  "methods_description": "EEG was recorded with an Emotiv EPOC at 128 Hz over 14 channels during eyes-open rest and the SIMKAP multitasking test. Continuous 150 s recordings were rebuilt by joining 297 overlapping two-second windows, keeping each overlap once (19,200 samples per channel), and written as BrainVision files with no filtering, re-referencing or resampling.",
+  "description": "This dataset is a BIDS EEG derivative of the STEW (Simultaneous Task EEG Workload) dataset. It contains 96 BrainVision recordings from 48 participants, two 150-second recordings each, acquired with a 14-channel Emotiv EPOC at 128 Hz. The continuous recordings were rebuilt from the overlapping 2-second windows distributed by the MONSTER benchmark mirror. Binary workload class labels are provided as benchmark targets.",
+  "methods_description": "EEG was recorded with an Emotiv EPOC (14 channels, 128 Hz) during eyes-open rest and the SIMKAP multitasking test. Continuous 150 s recordings (19,200 samples per channel) were reconstructed by joining 297 two-second windows and retaining each 192-sample overlap once. Values were preserved without filtering, re-referencing or resampling, and were written as 32-bit float BrainVision files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -13,7 +13,10 @@
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "mental workload"
@@ -70,5 +73,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "609380ab8971dc89f7db7c09b193e5910bdb2477ae630f0f21d8cd8db644f733"
+  "source_hash": "39f004e112e801f3ecf117b0cd4ddd144dc71f95b88d4ac59970eaabd46fcf18"
 }
