@@ -1,0 +1,77 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Wei Lun Lim": {},
+    "Olga Sourina": {},
+    "Lipo Wang": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.21227/44r8-ya50",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1109/TNSRE.2018.2872924",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001964",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001964",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "STEW: Simultaneous Task EEG Workload Dataset",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "36 B (1 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "A BIDS derivative of the STEW (Simultaneous Task EEG Workload) dataset, containing 96 continuous 150-second BrainVision recordings from 48 participants. Data were acquired with a 14-channel Emotiv EPOC at 128 Hz during eyes-open rest and the SIMKAP multitasking test. Continuous recordings were reconstructed from the overlapping 2-second windows distributed in the MONSTER benchmark mirror, with binary workload-related targets preserved as events.",
+  "methods_description": "EEG was recorded with an Emotiv EPOC (14 channels, 128 Hz) during eyes-open rest and SIMKAP multitasking. Continuous 150 s recordings (19,200 samples per channel) were rebuilt by joining 297 overlapping two-second windows, retaining each overlap once, without filtering, re-referencing or resampling.",
+  "keywords": [
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "mental workload"
+    },
+    {
+      "term": "multitasking"
+    },
+    {
+      "term": "SIMKAP"
+    },
+    {
+      "term": "Emotiv EPOC"
+    },
+    {
+      "term": "BrainVision"
+    }
+  ],
+  "source_hash": "c35354c4bb27b255145e5079ce1abe26d2c0f6e35248614325237fa8f896be3d"
+}
