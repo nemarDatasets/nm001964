@@ -1,5 +1,5 @@
 1.0.1	2026-12-26
-	- Document the STEW cohort and consent source, retain mirror class codes and clarify signal units.
+  - Document the STEW cohort and consent source, retain mirror class codes and clarify signal units and research ethics.
 
 1.0.0	2026-12-26
-	- Initial BIDS conversion of the Hugging Face mirror monster-monash/STEW.
+  - Initial BIDS conversion of the Hugging Face mirror monster-monash/STEW.
