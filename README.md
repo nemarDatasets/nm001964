@@ -26,7 +26,7 @@ Wei Lun Lim's [doctoral thesis](https://hdl.handle.net/10356/137111), section 3.
 
 > Participants were informed of the experimental procedure and written consent was obtained.
 
-The author also affirms compliance with Nanyang Technological University’s ethics policies in the Statement of Originality (p. I). Section 3.2.2 explains that two incomplete records were excluded from the 50 participants recruited. Section 3.2.1.3 links the questionnaire to chapter 5, which the author identifies as the STEW study. Section 6.2.1 identifies the 48-participant rest and multitasking dataset as STEW.
+The thesis supervisor also affirms compliance with Nanyang Technological University’s ethics policies in the Supervisor Declaration Statement (p. II). Section 3.2.2 explains that two incomplete records were excluded from the 50 participants recruited. Section 3.2.1.3 links the questionnaire to chapter 5, which the author identifies as the STEW study. Section 6.2.1 identifies the 48-participant rest and multitasking dataset as STEW.
 
 ## Quality control and license
 
