@@ -12,13 +12,13 @@ We used all 28,512 windows in `STEW_X.npy`, their targets in `STEW_y.npy` and th
 
 The Emotiv EPOC recorded 14 EEG channels at 128 Hz. The derivative retains that sampling rate. Each recording joins 297 two-second windows in source order. Adjacent windows share 192 identical samples per channel. Retaining each overlap once gives 19,200 samples per channel. The conversion preserves the mirror's floating-point values without filtering, re-referencing or resampling.
 
-Channel names follow the column order in the DataPort documentation. The mirror leaves the reference and physical units unspecified. The BrainVision headers use a nominal microvolt scale with resolution 1 to store the numeric values. The channel tables mark physical units as unavailable. Absolute voltage measurements require independent calibration.
+The channel order matches the 14 electrode sites listed in section 3.2.2.1 of Lim’s thesis. The thesis describes 16-bit acquisition with Emotiv TestBench. The BrainVision files store 32-bit floating-point samples. The mirror leaves the reference and physical units unspecified. The BrainVision headers use a nominal microvolt scale with resolution 1 to store the numeric values. The channel tables mark physical units as unavailable. Absolute voltage measurements require independent calibration.
 
 ## Tasks and events
 
 The experiment included eyes-open rest and the SIMKAP multitasking test. Both use `task-workload` because the mirror does not identify the condition for each recording. For each participant, `run-01` and `run-02` follow the order of the two blocks in the mirror. They do not establish acquisition order.
 
-Each event spans a recording. The labels `class_0` and `class_1` preserve the two numeric targets. The mirror describes a workload rating threshold of 4 on a nine-point scale. Its documentation does not explicitly map each number to a rating category. The thesis also reports missing ratings for three participants in the questionnaire analysis. Interpret the codes as benchmark targets only.
+Each event spans a recording. The labels `class_0` and `class_1` preserve the two numeric targets. The mirror defines low workload as ratings of 1–4 and high workload as 5–9. Its documentation does not explicitly map each number to a rating category. Section 5.2.3 of the thesis reports missing ratings for three participants. The thesis uses three rating bands for its questionnaire analysis, while the mirror supplies two classes. Interpret the codes as benchmark targets only.
 
 ## Research ethics and written consent
 

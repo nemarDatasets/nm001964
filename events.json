@@ -1,4 +1,5 @@
 {
+  "Description": "One event per recording spans the 297 overlapping windows that share a single MONSTER classification target.",
   "trial_type": {
     "Description": "Binary target supplied for all windows of this recording by MONSTER. The suffix is the numeric target in STEW_y.npy.",
     "Levels": {

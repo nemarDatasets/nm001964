@@ -2,7 +2,7 @@
   "Name": "STEW: Simultaneous Task EEG Workload Dataset",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "License": "CC-BY-4.0",
   "Authors": [
     "Wei Lun Lim",

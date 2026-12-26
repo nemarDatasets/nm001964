@@ -1,3 +1,6 @@
+1.0.2	2026-12-26
+  - Describe channel order and acquisition precision, document the event and channel tables and distinguish the mirror targets from the thesis rating bands.
+
 1.0.1	2026-12-26
   - Document the STEW cohort and consent source, retain mirror class codes and clarify signal units and research ethics.
 
