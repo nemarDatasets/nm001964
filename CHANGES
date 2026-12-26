@@ -1,3 +1,6 @@
+1.0.3	2026-12-26
+  - Document the file layout and pair the STEW DOI 10.21227/44r8-ya50 with its MONSTER mirror URL and revision 923edf62979de38b907b2c2ad684e3b734126bee.
+
 1.0.2	2026-12-26
   - Describe channel order and acquisition precision, document the event and channel tables and distinguish the mirror targets from the thesis rating bands.
 

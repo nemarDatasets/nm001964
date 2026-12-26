@@ -2,7 +2,7 @@
   "Name": "STEW: Simultaneous Task EEG Workload Dataset",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "License": "CC-BY-4.0",
   "Authors": [
     "Wei Lun Lim",
@@ -17,12 +17,9 @@
   ],
   "SourceDatasets": [
     {
+      "DOI": "10.21227/44r8-ya50",
       "URL": "https://huggingface.co/datasets/monster-monash/STEW",
       "Version": "923edf62979de38b907b2c2ad684e3b734126bee"
-    },
-    {
-      "DOI": "10.21227/44r8-ya50",
-      "URL": "https://doi.org/10.21227/44r8-ya50"
     }
   ],
   "ReferencesAndLinks": [

@@ -8,6 +8,12 @@ The conversion uses https://huggingface.co/datasets/monster-monash/STEW at revis
 
 We used all 28,512 windows in `STEW_X.npy`, their targets in `STEW_y.npy` and the participant grouping in `STEW_subject_id.csv`. The source arrays, CSV files, loader, metadata and cross-validation splits are omitted. The conversion uses the mirror rather than the original DataPort exports. It includes neither questionnaire scores nor the other tasks described in the broader experiment.
 
+In `SourceDatasets`, the DOI identifies the original STEW dataset. The URL and version identify the MONSTER mirror and the exact commit used here. The commit hash applies only to the mirror.
+
+## File layout
+
+Each participant directory contains an `eeg/` folder with two runs. Open each run’s `.vhdr` header with the accompanying `.eeg` signal and `.vmrk` marker file in the same folder. The EEG JSON describes the recording, the channels table lists electrodes in signal order and the events table gives the benchmark label. The root files `channels.json` and `events.json` describe those tables across runs.
+
 ## Acquisition and reconstruction
 
 The Emotiv EPOC recorded 14 EEG channels at 128 Hz. The derivative retains that sampling rate. Each recording joins 297 two-second windows in source order. Adjacent windows share 192 identical samples per channel. Retaining each overlap once gives 19,200 samples per channel. The conversion preserves the mirror's floating-point values without filtering, re-referencing or resampling.
