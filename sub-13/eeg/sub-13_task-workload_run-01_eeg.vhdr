@@ -1,0 +1,29 @@
+Brain Vision Data Exchange Header File Version 1.0
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-13_task-workload_run-01_eeg.eeg
+MarkerFile=sub-13_task-workload_run-01_eeg.vmrk
+DataFormat=BINARY
+DataOrientation=MULTIPLEXED
+NumberOfChannels=14
+SamplingInterval=7812.5
+
+[Binary Infos]
+BinaryFormat=IEEE_FLOAT_32
+
+[Channel Infos]
+Ch1=AF3,,1,µV
+Ch2=F7,,1,µV
+Ch3=F3,,1,µV
+Ch4=FC5,,1,µV
+Ch5=T7,,1,µV
+Ch6=P7,,1,µV
+Ch7=O1,,1,µV
+Ch8=O2,,1,µV
+Ch9=P8,,1,µV
+Ch10=T8,,1,µV
+Ch11=FC6,,1,µV
+Ch12=F4,,1,µV
+Ch13=F8,,1,µV
+Ch14=AF4,,1,µV

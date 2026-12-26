@@ -1,0 +1,35 @@
+{
+  "Name": "STEW: Simultaneous Task EEG Workload Dataset",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "Version": "1.0.1",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Wei Lun Lim",
+    "Olga Sourina",
+    "Lipo Wang"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "BIDS conversion pipeline",
+      "Description": "Rebuilt continuous 150 s recordings from the mirror's overlapping 2 s windows and wrote BrainVision files."
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://huggingface.co/datasets/monster-monash/STEW",
+      "Version": "923edf62979de38b907b2c2ad684e3b734126bee"
+    },
+    {
+      "DOI": "10.21227/44r8-ya50",
+      "URL": "https://doi.org/10.21227/44r8-ya50"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://huggingface.co/datasets/monster-monash/STEW",
+    "https://doi.org/10.21227/44r8-ya50",
+    "https://doi.org/10.1109/TNSRE.2018.2872924",
+    "https://hdl.handle.net/10356/137111",
+    "https://arxiv.org/abs/2502.15122"
+  ]
+}

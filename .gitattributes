@@ -1,0 +1,10 @@
+* annex.backend=SHA256E
+*.json annex.largefiles=nothing
+*.tsv annex.largefiles=nothing
+*.vhdr annex.largefiles=nothing
+*.vmrk annex.largefiles=nothing
+README.md annex.largefiles=nothing
+CHANGES annex.largefiles=nothing
+LICENSE annex.largefiles=nothing
+derivatives/neuralreport/** annex.largefiles=nothing
+*.eeg annex.largefiles=anything

@@ -1,0 +1,14 @@
+{
+  "TaskName": "workload",
+  "TaskDescription": "One recording of the STEW multitasking workload experiment (resting baseline or multitasking test; the mirror does not say which).",
+  "SamplingFrequency": 128,
+  "EEGChannelCount": 14,
+  "EEGReference": "n/a",
+  "PowerLineFrequency": "n/a",
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 150,
+  "RecordingType": "continuous",
+  "Manufacturer": "Emotiv",
+  "ManufacturersModelName": "EPOC",
+  "Description": "Reconstructed from 297 overlapping MONSTER windows. The physical amplitude unit and EEG reference are undocumented."
+}
