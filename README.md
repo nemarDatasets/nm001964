@@ -37,3 +37,9 @@ The thesis supervisor also affirms compliance with Nanyang Technological Univers
 ## Quality control and license
 
 The signal quality report is in [derivatives/neuralreport/report.html](derivatives/neuralreport/report.html). The mirror and IEEE DataPort both specify [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [LICENSE](LICENSE).
+
+## Ethics
+
+From the STEW paper (Lim, Sourina, & Wang, 2018, `https://doi.org/10.1109/TNSRE.2018.2872924`, author PDF `https://personal.ntu.edu.sg/elpwang/PDF_web/08478165.pdf`, p. 2):
+
+> "Participants were informed of the experimental procedure and written consent was obtained. After the experiment, participants were provided monetary compensation for their time. This study was conducted according to the declaration of Helsinki and was approved by the Institutional Review Board of the Nanyang Technological University (approval number: IRB-2014-04-026)."
