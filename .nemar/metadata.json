@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "STEW: Simultaneous Task EEG Workload Dataset",
-  "description": "This dataset is a BIDS derivative of the STEW (Simultaneous Task EEG Workload) dataset. It contains 96 continuous 150-second BrainVision recordings from 48 participants, acquired with a 14-channel Emotiv EPOC at 128 Hz. Recordings were reconstructed from the overlapping 2-second windows distributed in the MONSTER benchmark mirror. Binary workload class labels are provided for eyes-open rest and SIMKAP multitasking conditions.",
-  "methods_description": "EEG was recorded with a 14-channel Emotiv EPOC at 128 Hz during eyes-open rest and the SIMKAP multitasking test. Each continuous recording was rebuilt by joining 297 two-second windows and keeping each 192-sample overlap once, giving 19,200 samples per channel. Values are stored as 32-bit floats without filtering, re-referencing or resampling.",
+  "description": "A BIDS derivative of the STEW (Simultaneous Task EEG Workload) dataset containing 96 continuous 150-second, 14-channel Emotiv EPOC EEG recordings from 48 participants, two per participant. The recordings were rebuilt from the overlapping 2-second windows distributed in the MONSTER benchmark mirror. Binary workload targets (low vs. high) are retained as event labels. The original study covered eyes-open rest and the SIMKAP multitasking test.",
+  "methods_description": "EEG was recorded with an Emotiv EPOC at 128 Hz from 14 channels. Continuous recordings were reconstructed by joining 297 two-second windows and keeping each 192-sample overlap once, giving 19,200 samples per channel. Values were saved in BrainVision format as 32-bit floats without filtering, re-referencing or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -13,10 +13,7 @@
   },
   "keywords": [
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "EEG"
     },
     {
       "term": "mental workload"
@@ -25,13 +22,15 @@
       "term": "multitasking"
     },
     {
-      "term": "Emotiv EPOC"
-    },
-    {
       "term": "SIMKAP"
     },
     {
-      "term": "BIDS derivative"
+      "term": "Emotiv EPOC"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -62,7 +61,7 @@
     "eeg"
   ],
   "sizes": [
-    "36 B (1 files)"
+    "98.44 MB (97 files)"
   ],
   "formats": [
     ".eeg",
@@ -74,5 +73,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "4a578dc51f712736088a864158b4639becfd13e5da87229022bb0855879fb8de"
+  "source_hash": "2fd81af3d41638bb0bb19754c20d594e1e823326c87de15529e817de83888746"
 }
