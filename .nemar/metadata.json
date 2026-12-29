@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "STEW: Simultaneous Task EEG Workload Dataset",
-  "description": "A BIDS derivative of the STEW (Simultaneous Task EEG Workload) dataset containing 96 continuous 150-second, 14-channel Emotiv EPOC EEG recordings from 48 participants, two per participant. The recordings were rebuilt from the overlapping 2-second windows distributed in the MONSTER benchmark mirror. Binary workload targets (low vs. high) are retained as event labels. The original study covered eyes-open rest and the SIMKAP multitasking test.",
-  "methods_description": "EEG was recorded with an Emotiv EPOC at 128 Hz from 14 channels. Continuous recordings were reconstructed by joining 297 two-second windows and keeping each 192-sample overlap once, giving 19,200 samples per channel. Values were saved in BrainVision format as 32-bit floats without filtering, re-referencing or resampling.",
+  "description": "This derivative dataset contains 96 continuous BrainVision EEG recordings from 48 participants in the STEW (Simultaneous Task EEG Workload) study. Each participant contributed two 150-second recordings, acquired with a 14-channel Emotiv EPOC headset at 128 Hz during eyes-open rest and the SIMKAP multitasking test. Continuous signals were rebuilt from the overlapping 2-second windows distributed by the MONSTER benchmark. Binary low/high workload targets are provided as event labels.",
+  "methods_description": "EEG was recorded with an Emotiv EPOC at 128 Hz from 14 channels during rest and SIMKAP multitasking. Continuous 150 s recordings were reconstructed from 297 overlapping 2 s windows in the MONSTER mirror, with the 192-sample overlaps retained once. The result was 19,200 samples per channel, stored as 32-bit float BrainVision files without filtering, re-referencing or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,9 +28,7 @@
       "term": "Emotiv EPOC"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "workload classification"
     }
   ],
   "related_identifiers": [
@@ -73,5 +71,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "2fd81af3d41638bb0bb19754c20d594e1e823326c87de15529e817de83888746"
+  "source_hash": "7b2185dff235002b26b9349d827da78ba8e9a2cf0abf320863a482fe98e3cf55"
 }
