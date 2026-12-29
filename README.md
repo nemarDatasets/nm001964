@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001964-blue)](https://doi.org/10.82901/nemar.nm001964)
+
 # STEW: Simultaneous Task EEG Workload Dataset
 
 This EEG derivative contains 96 BrainVision recordings from all 48 participants in the MONSTER release of STEW. Each participant contributes two 150-second recordings, for a total of four hours.
